@@ -1,0 +1,78 @@
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:orientation="vertical"
+    android:foreground="?selectableItemBackgroundBorderless">
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:padding="10dp"
+        android:orientation="vertical"
+        >
+
+
+
+
+
+        <ImageView
+            android:id="@+id/resFoodImage"
+            android:layout_width="200dp"
+            android:layout_height="200dp"
+            tools:src="@drawable/ic_burger_image"
+            android:padding="0dp"
+            android:background="@drawable/background"
+            android:backgroundTint="@color/redd"
+
+            />
+        <TextView
+            android:id="@+id/foodPrice"
+            android:layout_marginStart="5dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            tools:text="12$"
+            android:textColor="@color/black"
+            android:textStyle="bold"
+            android:textSize="32sp"
+            />
+        <TextView
+            android:id="@+id/foodNazvanie"
+            android:layout_marginTop="10dp"
+            android:layout_marginStart="5dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            tools:text="Salad Burger"
+            android:textSize="24sp"
+            android:textColor="@color/black"
+            />
+
+        <TextView
+            android:id="@+id/foodMass"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            tools:text="330г"
+            android:layout_marginStart="5dp"
+            android:textSize="22sp"
+            />
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/foodSelector"
+        android:layout_width="50dp"
+        android:layout_height="50dp"
+        android:textAlignment="center"
+        android:textColor="@color/black"
+        android:paddingBottom="5dp"
+        android:textStyle="bold"
+        android:textSize="30sp"
+        tools:text="✚"
+        android:backgroundTint="@color/white"
+        android:background="@drawable/circle"
+        android:layout_marginStart="150dp"
+        android:layout_marginTop="150dp"
+        />
+
+
+
+</FrameLayout>
